@@ -1,0 +1,102 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 60px;
+}
+
+.app-container {
+  display: flex;
+  background-color: #f5f6f8;
+}
+
+.content {
+  flex: 1;
+  padding: 30px 20px;
+  margin-top: 60px;
+}
+
+.sidebar {
+  height: calc(100vh - 60px);
+  width: 250px;
+  position: sticky;
+  top: 60px;
+  background-color: #1e1f26;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.nav-link {
+  color: #cbd5e1;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  display: block;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.nav-link.active {
+  background: none;
+  color: white;
+  font-weight: 600;
+}
+
+.post-card {
+  width: 600px;
+  border-radius: 12px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.hastag {
+  margin: 0 5px;
+}
+
+.reaction {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #e6f4ea;
+  text-align: center;
+  font-weight: 500;
+}
+
+.WelcomeMessage {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.WelcomeMessage h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.WelcomeMessage button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
