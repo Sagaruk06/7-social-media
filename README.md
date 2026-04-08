@@ -1,20 +1,43 @@
-# 7-social-media
+# 🚀 7-social-media
 
-A modern social media web application built with React. Users can create, edit, delete, and interact with posts using features like likes, tags, and dynamic UI updates. Includes routing, context API for state management, and a clean responsive design.
+A modern **Social Media Web Application** built using **React + Vite**.  
+Users can create, edit, and delete posts with a clean and responsive UI.
 
-# React + Vite
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🛠️ Tech Stack
 
-Currently, two official plugins are available:
+- ⚛️ React.js
+- ⚡ Vite
+- 🎨 CSS
+- 🌐 JavaScript (ES6+)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
+## 🌐 Live Demo
 
-## React Compiler
+🔗 https://thunderous-marigold-341143.netlify.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 📝 Create New Post  
+- 🗑️ Delete Post  
+- ✏️ Edit Post  
+- ❤️ Like / Dislike System  
+- 🏷️ Tags Support  
+- 🔄 Dynamic UI Updates  
+- 📱 Responsive Design  
+- 🔍 Search Bar  
+- 🔐 Login / Signup UI (Frontend)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+---
+
+## 🚀 Installation & Setup
+
+```bash
+git clone https://github.com/Sagaruk06/7-social-media.git
+cd 7-social-media
+npm install
+npm run dev 
+
